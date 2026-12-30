@@ -39,6 +39,8 @@ type FlowExecutor struct {
 	Context context.Context
 
 	solvers map[StageComponent]SolverFunction
+	// Set when the user appended an MFA code to their password
+	mfaCodeEntered bool
 
 	cip       string
 	api       *api.APIClient
